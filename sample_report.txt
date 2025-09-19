@@ -1,0 +1,21 @@
+Medical Report for Patient: Jane Doe
+
+Test: Complete Blood Count (CBC)
+
+Hemoglobin: 11.5 g/dL (Normal Range: 12-16 g/dL) - Low
+
+White Blood Cell Count: 8.0 x10^9/L (Normal: 4-11) - Normal
+
+Platelet Count: 150 x10^9/L (Normal: 150-450) - Normal
+
+Test: Lipid Profile
+
+Total Cholesterol: 250 mg/dL (Normal: <200) - High
+
+HDL Cholesterol: 40 mg/dL (Normal: >40) - Borderline
+
+LDL Cholesterol: 160 mg/dL (Normal: <100) - High
+
+Triglycerides: 180 mg/dL (Normal: <150) - High
+
+Diagnosis: Mild anemia and dyslipidemia. Recommend lifestyle changes and follow-up.
